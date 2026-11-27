@@ -57,10 +57,18 @@
 </head>
 <body>
   <div class="player-wrap">
-    <video src="https://github.com/ssouhaibel/souhaib/releases/download/valid/reel.mov" controls playsinline preload="metadata"></video>
+    <video src="https://github.com/ssouhaibel/sshouaibel.github.io/releases/download/valid2/one.reel.network.optimized.mov" controls playsinline preload="metadata"></video>
   </div>
   <p class="note">
     Certains projets privés (mariages, films confidentiels, etc.) ne figurent pas dans ce showreel.
   </p>
+  <script>
+    window.addEventListener("load", () => {
+      const video = document.getElementById("reel");
+      if (video && video.readyState < 3) {
+        video.load();
+      }
+    });
+  </script>
 </body>
 </html>
